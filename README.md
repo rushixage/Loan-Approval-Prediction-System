@@ -1,9 +1,9 @@
-🏦 Loan Approval Prediction System
-📌 Project Overview
+Loan Approval Prediction System
+ -Project Overview
 This project predicts whether a loan application will be approved or not using machine learning. The dataset contains applicant details such as income, credit history, education, and property area.
-🎯 Objective
+ -Objective
 To build a classification model that can assist financial institutions in making loan approval decisions based on applicant data.
-📊 Dataset Features
+ -Dataset Features
 ApplicantIncome
 CoapplicantIncome
 LoanAmount
@@ -15,7 +15,7 @@ Dependents
 Education
 Self_Employed
 Property_Area
-⚙️ Steps Performed
+ -Steps Performed
 Data Cleaning
 Handled missing values using mean (numerical) and mode (categorical)
 Data Preprocessing
@@ -26,23 +26,23 @@ Logistic Regression
 Random Forest Classifier
 Model Evaluation
 Used Accuracy Score for evaluation
-📈 Results
+ -Results
 Model
 Accuracy
 Logistic Regression
 0.828
 Random Forest
 0.777
-🔍 Key Insights
+ -Key Insights
 Credit_History showed highest correlation with loan approval
 Removing Credit_History did not significantly affect accuracy
 Scaling did not improve Logistic Regression performance
 Logistic Regression outperformed Random Forest due to:
 small dataset size
 simple feature relationships
-🧠 Conclusion
+ -Conclusion
 A simple model like Logistic Regression performed best for this dataset. This shows that model selection should depend on data complexity rather than choosing more powerful algorithms blindly.
-🚀 Future Improvements
+ -Future Improvements
 Try Gradient Boosting models
 Hyperparameter tuning
 Use larger dataset
